@@ -185,7 +185,7 @@ if (contactForm) {
             showSuccessMessage();
             contactForm.reset();
         } catch (_) {
-            alert('Your request could not be sent. Please try again or call 289-698-4155. Your details are still in the form.');
+            alert('Your request could not be sent. Please try again or email info@scoopster.ca. Your details are still in the form.');
         } finally {
             submitButton.disabled = false;
         }
